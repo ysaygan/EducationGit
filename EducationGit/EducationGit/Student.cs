@@ -8,5 +8,7 @@ namespace EducationGit
 {
     internal class Student
     {
+
+        public int MyProperty { get; set; }
     }
 }
